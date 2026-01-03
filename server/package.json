@@ -1,0 +1,38 @@
+{
+	"name": "playvault",
+	"version": "1.0.0",
+	"description": "**PokeVault** is a full-stack video game collection and marketplace platform that allows users to discover games, build personal libraries, and trade or sell items with other users.",
+	"main": "server.ts",
+	"scripts": {
+		"dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+		"typecheck": "tsc --noEmit",
+		"fetch-cards": "ts-node src/scripts/fetch-all-cards.ts",
+		"populate-cards-index": "ts-node src/scripts/populate-cards-index.ts",
+		"seed-cards": "ts-node src/scripts/seed-cards.ts",
+		"parse-enhanced-cards": "ts-node src/scripts/parse-enhanced-cards.ts",
+		"drop-tables": "ts-node src/scripts/drop-tables.ts",
+		"create-schema": "ts-node src/scripts/create-schema.ts",
+		"seed-new-schema": "ts-node src/scripts/seed-new-schema.ts"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"@types/pg": "^8.16.0",
+		"axios": "^1.13.2",
+		"cors": "^2.8.5",
+		"dotenv": "^17.2.3",
+		"express": "^5.2.1",
+		"pg": "^8.16.3",
+		"zod": "^4.2.1"
+	},
+	"devDependencies": {
+		"@types/cors": "^2.8.19",
+		"@types/express": "^5.0.6",
+		"@types/node": "^25.0.3",
+		"ts-node": "^10.9.2",
+		"ts-node-dev": "^2.0.0",
+		"tsx": "^4.21.0",
+		"typescript": "^5.9.3"
+	}
+}
